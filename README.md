@@ -1,4 +1,4 @@
-# Java-Dashboard-
+# Sales-Dashboard-
 
 import { useState } from "react";
 import {
